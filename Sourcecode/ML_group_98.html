@@ -3,7 +3,7 @@
 <html lang="en">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>ML_group_98_fixed</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>ML_group_98</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -10477,8 +10477,8 @@ Both methods consistently rank engineered interaction features near the top, whi
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="4(a)-Train-test-split-design">4(a) Train-test split design<a class="anchor-link" href="#4(a)-Train-test-split-design">¶</a></h2><p>Two splits are used:</p>
 <ol>
-<li><strong>80:20 split</strong> (mandatory)</li>
-<li><strong>70:30 split</strong> (additional custom split)</li>
+<li><strong>80:20 split</strong></li>
+<li><strong>70:30 split</strong></li>
 </ol>
 <p>Both are <strong>stratified</strong> so that class proportions remain stable across train and test sets.</p>
 </div>
@@ -10638,7 +10638,7 @@ This keeps runtime practical while still systematically searching useful setting
 <div class="jp-InputPrompt jp-InputArea-prompt">In [28]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Hyperparameter tuning on mandatory 80:20 split</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Hyperparameter tuning on 80:20 split</span>
 <span class="n">best_models</span> <span class="o">=</span> <span class="p">{}</span>
 <span class="n">tuning_summary</span> <span class="o">=</span> <span class="p">[]</span>
 
